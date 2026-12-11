@@ -1,9 +1,12 @@
 import "dotenv/config"
 import bcrypt from "bcryptjs"
 import cors from "cors"
+import dns from "node:dns"
 import express from "express"
 import jwt from "jsonwebtoken"
 import { MongoClient, ObjectId } from "mongodb"
+
+dns.setServers(["1.1.1.1", "8.8.8.8"])
 
 const PORT = Number(process.env.PORT || 8000)
 const MONGODB_URI = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017"
@@ -14,16 +17,12 @@ const app = express()
 app.use(cors({ origin: true, credentials: true }))
 app.use(express.json())
 
-let activeClient = new MongoClient(MONGODB_URI)
-try {
-  await activeClient.connect()
-} catch (atlasError) {
-  if (!MONGODB_URI.startsWith("mongodb+srv://")) throw atlasError
-  console.warn("MongoDB Atlas unavailable; falling back to local MongoDB.")
-  await activeClient.close()
-  activeClient = new MongoClient("mongodb://127.0.0.1:27017")
-  await activeClient.connect()
+if (!MONGODB_URI.startsWith("mongodb+srv://")) {
+  throw new Error("This backend requires a MongoDB Atlas mongodb+srv:// URI.")
 }
+
+const activeClient = new MongoClient(MONGODB_URI)
+await activeClient.connect()
 const db = activeClient.db(MONGODB_DATABASE)
 const users = db.collection("users")
 const formData = db.collection("form_data")
