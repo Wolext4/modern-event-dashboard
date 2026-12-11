@@ -18,7 +18,7 @@ const sampleProfileData = {
   phone: "+1 (555) 123-4567",
   bio: "Event management professional with 5+ years of experience organizing corporate conferences and music festivals.",
   jobTitle: "Senior Event Manager",
-  company: "EventMaster Inc.",
+  company: "Evanta Inc.",
 }
 
 export default function ProfilePage() {

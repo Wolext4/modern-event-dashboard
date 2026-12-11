@@ -7,7 +7,7 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "EventMaster - Event Management Dashboard",
+  title: "Evanta - Event Management Dashboard",
   description: "Professional event management platform",
     generator: 'v0.app'
 }

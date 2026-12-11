@@ -18,13 +18,13 @@ interface TutorialStep {
 const tutorialSteps: TutorialStep[] = [
   {
     id: "welcome",
-    title: "Welcome to EventMaster!",
+    title: "Welcome to Evanta!",
     description: "Let's get you started with managing your events effectively.",
     icon: CheckCircle,
     content: (
       <div className="space-y-4">
         <p className="text-muted-foreground">
-          EventMaster is your complete event management platform. This quick tutorial will help you understand the key features and how to use them effectively.
+          Evanta is your complete event management platform. This quick tutorial will help you understand the key features and how to use them effectively.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="flex items-start gap-3">
@@ -177,12 +177,12 @@ const tutorialSteps: TutorialStep[] = [
   {
     id: "settings",
     title: "Customize Your Experience",
-    description: "Personalize EventMaster to fit your needs.",
+    description: "Personalize Evanta to fit your needs.",
     icon: Settings,
     content: (
       <div className="space-y-4">
         <p className="text-muted-foreground">
-          Make EventMaster work the way you want it to:
+          Make Evanta work the way you want it to:
         </p>
         <div className="space-y-3">
           <div className="flex items-start gap-3">

@@ -63,7 +63,7 @@ export default function LoginPage() {
       <Card className="w-full max-w-md">
         <CardHeader>
           <CardTitle>Welcome back</CardTitle>
-          <CardDescription>Sign in to your EventMaster account</CardDescription>
+          <CardDescription>Sign in to your Evanta account</CardDescription>
         </CardHeader>
         <CardContent>
           <form className="space-y-4" onSubmit={submitLogin}>

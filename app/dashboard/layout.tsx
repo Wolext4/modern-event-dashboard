@@ -80,7 +80,7 @@ export default function DashboardLayout({
             <div className="rounded-md bg-primary p-1">
               <Home className="h-5 w-5 text-primary-foreground" />
             </div>
-            <h2 className="text-lg font-semibold text-primary">EventMaster</h2>
+            <h2 className="text-lg font-semibold text-primary">Evanta</h2>
           </Link>
         </div>
         <nav className="flex-1 overflow-auto py-4">
@@ -129,7 +129,7 @@ export default function DashboardLayout({
             </Avatar>
             <div className="flex-1">
               <p className="text-sm font-medium">John Doe</p>
-              <p className="text-xs text-muted-foreground">admin@eventmaster.com</p>
+              <p className="text-xs text-muted-foreground">admin@evanta.com</p>
             </div>
             <Button variant="ghost" size="icon" asChild>
               <Link href="/dashboard/logout">
@@ -158,7 +158,7 @@ export default function DashboardLayout({
                   <div className="rounded-md bg-primary p-1">
                     <Home className="h-5 w-5 text-primary-foreground" />
                   </div>
-                  <h2 className="text-lg font-semibold text-primary">EventMaster</h2>
+                  <h2 className="text-lg font-semibold text-primary">Evanta</h2>
                 </Link>
               </div>
               <nav className="flex-1 overflow-auto py-4">

@@ -45,7 +45,7 @@ export default function LogoutPage() {
             <LogOut className="h-6 w-6" />
           </div>
           <CardTitle className="text-xl">Logging Out</CardTitle>
-          <CardDescription>You are being logged out of EventMaster</CardDescription>
+          <CardDescription>You are being logged out of Evanta</CardDescription>
         </CardHeader>
         <CardContent className="text-center">
           <p>You will be redirected in {countdown} seconds...</p>

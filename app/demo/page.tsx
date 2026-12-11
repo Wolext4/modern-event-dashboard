@@ -89,7 +89,7 @@ function DemoApp() {
       {/* Sidebar */}
       <div className="hidden w-64 flex-col border-r border-slate-800 bg-slate-950 lg:flex">
         <div className="flex h-14 items-center border-b px-4">
-          <h2 className="text-lg font-semibold text-sky-300">EventMaster Demo</h2>
+          <h2 className="text-lg font-semibold text-sky-300">Evanta Demo</h2>
         </div>
         <nav className="flex-1 overflow-auto py-4">
           <div className="px-4 py-2">
@@ -159,7 +159,7 @@ function DemoApp() {
             </Avatar>
             <div className="flex-1">
               <p className="text-sm font-medium text-slate-100">Demo User</p>
-              <p className="text-xs text-slate-400">demo@eventmaster.com</p>
+              <p className="text-xs text-slate-400">demo@evanta.com</p>
             </div>
             <Button variant="ghost" size="icon">
               <LogOut className="h-4 w-4" />
@@ -236,7 +236,7 @@ function DemoApp() {
                 <p className="text-sm font-semibold uppercase tracking-wide text-sky-300">Demo Workspace</p>
                 <h1 className="text-3xl font-bold text-slate-100">{renderPageTitle()}</h1>
                 <p className="text-sm text-slate-400 max-w-2xl">
-                  Navigate freely through the demo to explore all features of EventMaster.
+                  Navigate freely through the demo to explore all features of Evanta.
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">
@@ -601,11 +601,11 @@ function SettingsPage() {
         <CardContent className="space-y-4">
           <div>
             <h3 className="font-medium text-slate-100 mb-2">Organization Name</h3>
-            <Input type="text" value="EventMaster Demo" className="bg-slate-800 border-slate-700" disabled />
+            <Input type="text" value="Evanta Demo" className="bg-slate-800 border-slate-700" disabled />
           </div>
           <div>
             <h3 className="font-medium text-slate-100 mb-2">Email</h3>
-            <Input type="email" value="demo@eventmaster.com" className="bg-slate-800 border-slate-700" disabled />
+            <Input type="email" value="demo@evanta.com" className="bg-slate-800 border-slate-700" disabled />
           </div>
         </CardContent>
       </Card>

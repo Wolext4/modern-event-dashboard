@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import { useEffect } from "react"
 import Link from "next/link"
@@ -26,7 +26,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Calendar className="h-6 w-6 text-sky-400" />
-            <h1 className="text-xl font-bold">EventMaster</h1>
+            <h1 className="text-xl font-bold">Evanta</h1>
           </div>
           <div className="flex items-center gap-4">
             <Button variant="ghost" asChild>
@@ -46,7 +46,7 @@ export default function LandingPage() {
             Manage Your Events with Ease
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            EventMaster is the complete platform for event planning, ticketing, and attendee management. From small meetups to large conferences, we've got you covered.
+            Evanta is the complete platform for event planning, ticketing, and attendee management. From small meetups to large conferences, we've got you covered.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
             <Button size="lg" asChild>
@@ -160,7 +160,7 @@ export default function LandingPage() {
         <div className="border border-primary/20 rounded-lg p-12 text-center bg-primary/5">
           <h3 className="text-2xl font-bold mb-4">Ready to get started?</h3>
           <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
-            Join hundreds of event organizers who trust EventMaster to run their events.
+            Join hundreds of event organizers who trust Evanta to run their events.
           </p>
           <Button size="lg" asChild>
             <Link href="/register">Create Your Free Account</Link>
@@ -174,9 +174,9 @@ export default function LandingPage() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Calendar className="h-5 w-5 text-sky-400" />
-              <span className="font-semibold">EventMaster</span>
+              <span className="font-semibold">Evanta</span>
             </div>
-            <p className="text-sm text-muted-foreground">Copyright 2025 EventMaster. All rights reserved.</p>
+            <p className="text-sm text-muted-foreground">Copyright 2025 Evanta. All rights reserved.</p>
           </div>
         </div>
       </footer>

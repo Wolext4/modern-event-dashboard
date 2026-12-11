@@ -493,7 +493,7 @@ export default function SettingsPage() {
                     <div className="flex items-start justify-between rounded-md border p-4">
                       <div className="space-y-1">
                         <p className="font-medium">Mobile Session</p>
-                        <p className="text-sm text-muted-foreground">San Francisco, CA, USA • EventMaster App on iOS</p>
+                        <p className="text-sm text-muted-foreground">San Francisco, CA, USA • Evanta App on iOS</p>
                         <p className="text-xs text-muted-foreground">Started April 4, 2025 at 9:45 PM</p>
                       </div>
                       <Button variant="outline" size="sm">

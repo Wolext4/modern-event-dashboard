@@ -31,11 +31,11 @@ export default function SettingsPage() {
   const [profileData, setProfileData] = useState({
     firstName: "John",
     lastName: "Doe",
-    email: "admin@eventmaster.com",
+    email: "admin@evanta.com",
     phone: "+1 (555) 123-4567",
     bio: "Event management professional with over 5 years of experience.",
     jobTitle: "Event Manager",
-    company: "EventMaster Inc.",
+    company: "Evanta Inc.",
   })
 
   // Auto-save hook for profile form
@@ -482,7 +482,7 @@ export default function SettingsPage() {
                     <div className="flex items-start justify-between rounded-md border p-4">
                       <div className="space-y-1">
                         <p className="font-medium">Mobile Session</p>
-                        <p className="text-sm text-muted-foreground">San Francisco, CA, USA • EventMaster App on iOS</p>
+                        <p className="text-sm text-muted-foreground">San Francisco, CA, USA • Evanta App on iOS</p>
                         <p className="text-xs text-muted-foreground">Started April 4, 2025 at 9:45 PM</p>
                       </div>
                       <Button variant="outline" size="sm">
@@ -676,18 +676,18 @@ export default function SettingsPage() {
                     <div className="flex-1 space-y-4">
                       <div className="space-y-2">
                         <Label htmlFor="org-name">Organization Name</Label>
-                        <Input id="org-name" defaultValue="EventMaster Inc." />
+                        <Input id="org-name" defaultValue="Evanta Inc." />
                       </div>
                       <div className="space-y-2">
                         <Label htmlFor="org-website">Website</Label>
-                        <Input id="org-website" defaultValue="https://eventmaster.example.com" />
+                        <Input id="org-website" defaultValue="https://evanta.example.com" />
                       </div>
                       <div className="space-y-2">
                         <Label htmlFor="org-description">Description</Label>
                         <Textarea
                           id="org-description"
                           placeholder="Describe your organization"
-                          defaultValue="EventMaster is a leading event management platform for professional conferences, workshops, and corporate events."
+                          defaultValue="Evanta is a leading event management platform for professional conferences, workshops, and corporate events."
                           className="min-h-32"
                         />
                       </div>

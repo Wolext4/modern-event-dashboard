@@ -81,7 +81,7 @@ export default function RegisterPage() {
       <Card className="w-full max-w-md">
         <CardHeader>
           <CardTitle>Create your account</CardTitle>
-          <CardDescription>Join EventMaster to start managing your events</CardDescription>
+          <CardDescription>Join Evanta to start managing your events</CardDescription>
         </CardHeader>
         <CardContent>
           <form className="space-y-4" onSubmit={submitRegister}>
